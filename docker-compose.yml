@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    container_name: benchmark_db
+    environment:
+      POSTGRES_USER: bench_admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: translation_benchmark
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+# заменила дефолтный порт, т.к. на ноутбуке этот порт занят локальным sql
