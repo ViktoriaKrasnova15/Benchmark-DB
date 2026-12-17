@@ -1,4 +1,3 @@
-# Что делает API: Предоставляет 3 эндпоинта для работы с бенчмарком
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 import psycopg2
